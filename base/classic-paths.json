@@ -1,0 +1,309 @@
+{
+ "expui/fileTypes/anyType": [
+  "fileTypes/any_type"
+ ],
+ "expui/fileTypes/archive": [
+  "fileTypes/archive",
+  "nodes/ppJar"
+ ],
+ "expui/fileTypes/binaryData": [
+  "fileTypes/binaryData"
+ ],
+ "expui/fileTypes/config": [
+  "fileTypes/config"
+ ],
+ "expui/fileTypes/css": [
+  "fileTypes/css"
+ ],
+ "expui/fileTypes/editorConfig": [
+  "nodes/editorconfig"
+ ],
+ "expui/fileTypes/html": [
+  "fileTypes/html"
+ ],
+ "expui/fileTypes/http": [
+  "fileTypes/http"
+ ],
+ "expui/fileTypes/i18n": [
+  "fileTypes/i18n"
+ ],
+ "expui/fileTypes/ideaModule": [
+  "nodes/ideaModule"
+ ],
+ "expui/fileTypes/ignored": [
+  "vcs/ignore_file"
+ ],
+ "expui/fileTypes/image": [
+  "fileTypes/image"
+ ],
+ "expui/fileTypes/java": [
+  "fileTypes/java",
+  "fileTypes/javaOutsideSource"
+ ],
+ "expui/fileTypes/javaClass": [
+  "fileTypes/javaClass"
+ ],
+ "expui/fileTypes/javaScript": [
+  "fileTypes/javaScript"
+ ],
+ "expui/fileTypes/json": [
+  "fileTypes/json"
+ ],
+ "expui/fileTypes/jsonSchema": [
+  "fileTypes/jsonSchema"
+ ],
+ "expui/fileTypes/manifest": [
+  "fileTypes/manifest"
+ ],
+ "expui/fileTypes/patch": [
+  "vcs/patch_file"
+ ],
+ "expui/fileTypes/properties": [
+  "fileTypes/properties"
+ ],
+ "expui/fileTypes/scratch": [
+  "actions/scratch"
+ ],
+ "expui/fileTypes/shell": [
+  "debugger/console",
+  "nodes/console"
+ ],
+ "expui/fileTypes/text": [
+  "fileTypes/custom",
+  "fileTypes/text"
+ ],
+ "expui/fileTypes/unknown": [
+  "fileTypes/unknown"
+ ],
+ "expui/fileTypes/wsdl": [
+  "fileTypes/wsdlFile"
+ ],
+ "expui/fileTypes/xhtml": [
+  "fileTypes/xhtml"
+ ],
+ "expui/fileTypes/xml": [
+  "fileTypes/dtd",
+  "fileTypes/xml"
+ ],
+ "expui/fileTypes/xsd": [
+  "fileTypes/xsdFile"
+ ],
+ "expui/fileTypes/yaml": [
+  "fileTypes/yaml"
+ ],
+ "expui/nodes/abstractException": [
+  "nodes/abstractException"
+ ],
+ "expui/nodes/alias": [
+  "nodes/alias"
+ ],
+ "expui/nodes/annotation": [
+  "nodes/annotationtype"
+ ],
+ "expui/nodes/class": [
+  "nodes/class"
+ ],
+ "expui/nodes/classAbstract": [
+  "nodes/abstractClass"
+ ],
+ "expui/nodes/classAnonymous": [
+  "nodes/anonymousClass"
+ ],
+ "expui/nodes/compiledClassesFolder": [
+  "nodes/compiledClassesFolder"
+ ],
+ "expui/nodes/constant": [
+  "nodes/constant"
+ ],
+ "expui/nodes/copyOfFolder": [
+  "nodes/copyOfFolder",
+  "vcs/folders"
+ ],
+ "expui/nodes/enum": [
+  "nodes/enum"
+ ],
+ "expui/nodes/exception": [
+  "nodes/exceptionClass"
+ ],
+ "expui/nodes/excludeRoot": [
+  "modules/excludeRoot"
+ ],
+ "expui/nodes/field": [
+  "nodes/field"
+ ],
+ "expui/nodes/folder": [
+  "nodes/folder",
+  "nodes/keymapAnt",
+  "nodes/keymapEditor",
+  "nodes/keymapMainMenu",
+  "nodes/keymapOther",
+  "nodes/keymapTools"
+ ],
+ "expui/nodes/function": [
+  "nodes/function"
+ ],
+ "expui/nodes/generatedSource": [
+  "modules/generatedSourceRoot"
+ ],
+ "expui/nodes/generatedTestRoot": [
+  "modules/generatedTestRoot"
+ ],
+ "expui/nodes/gvariable": [
+  "nodes/gvariable"
+ ],
+ "expui/nodes/homeFolder": [
+  "nodes/homeFolder"
+ ],
+ "expui/nodes/ideaProject": [
+  "nodes/enterpriseProject",
+  "nodes/ideaProject"
+ ],
+ "expui/nodes/interface": [
+  "nodes/interface"
+ ],
+ "expui/nodes/jdk": [
+  "nodes/ppJdk"
+ ],
+ "expui/nodes/lambda": [
+  "nodes/lambda"
+ ],
+ "expui/nodes/library": [
+  "nodes/ppLib"
+ ],
+ "expui/nodes/libraryFolder": [
+  "nodes/ppLibFolder"
+ ],
+ "expui/nodes/method": [
+  "nodes/method"
+ ],
+ "expui/nodes/methodAbstract": [
+  "nodes/abstractMethod"
+ ],
+ "expui/nodes/methodReference": [
+  "nodes/methodReference"
+ ],
+ "expui/nodes/modelClass": [
+  "nodes/modelClass"
+ ],
+ "expui/nodes/module": [
+  "actions/moduleDirectory",
+  "nodes/Module"
+ ],
+ "expui/nodes/moduleGroup": [
+  "nodes/moduleGroup"
+ ],
+ "expui/nodes/moduleJava": [
+  "nodes/javaModule"
+ ],
+ "expui/nodes/package": [
+  "nodes/package"
+ ],
+ "expui/nodes/parameter": [
+  "nodes/newParameter",
+  "nodes/parameter"
+ ],
+ "expui/nodes/plugin": [
+  "nodes/plugin",
+  "nodes/pluginRestart",
+  "nodes/pluginnotinstalled",
+  "nodes/pluginobsolete"
+ ],
+ "expui/nodes/property": [
+  "nodes/property",
+  "nodes/propertyRead",
+  "nodes/propertyReadStatic",
+  "nodes/propertyReadWrite",
+  "nodes/propertyReadWriteStatic",
+  "nodes/propertyWrite",
+  "nodes/propertyWriteStatic"
+ ],
+ "expui/nodes/record": [
+  "nodes/record"
+ ],
+ "expui/nodes/resourcesRoot": [
+  "modules/resourcesRoot"
+ ],
+ "expui/nodes/sourceRoot": [
+  "modules/sourceRoot"
+ ],
+ "expui/nodes/testResourcesRoot": [
+  "modules/testResourcesRoot"
+ ],
+ "expui/nodes/testRoot": [
+  "modules/testRoot"
+ ],
+ "expui/nodes/testSourceFolder": [
+  "nodes/testSourceFolder"
+ ],
+ "expui/nodes/type": [
+  "nodes/type"
+ ],
+ "expui/nodes/variable": [
+  "nodes/variable"
+ ],
+ "expui/nodes/webFolder": [
+  "nodes/webFolder"
+ ],
+ "icons/expui/gradle": [
+  "icons/gradle",
+  "icons/gradleFile",
+  "icons/toolWindowGradle"
+ ],
+ "images/expui/build/mavenModule": [
+  "images/modulesClosed"
+ ],
+ "images/expui/build/mavenProject": [
+  "images/mavenProject",
+  "images/mavenRepoLocal"
+ ],
+ "images/expui/toolwindow/maven": [
+  "images/toolWindowMaven"
+ ],
+ "org/jetbrains/kotlin/idea/icons/expui/abstractClassKotlin": [
+  "org/jetbrains/kotlin/idea/icons/abstractClassKotlin"
+ ],
+ "org/jetbrains/kotlin/idea/icons/expui/annotationKotlin": [
+  "org/jetbrains/kotlin/idea/icons/annotationKotlin"
+ ],
+ "org/jetbrains/kotlin/idea/icons/expui/classKotlin": [
+  "org/jetbrains/kotlin/idea/icons/classKotlin"
+ ],
+ "org/jetbrains/kotlin/idea/icons/expui/enumKotlin": [
+  "org/jetbrains/kotlin/idea/icons/enumKotlin"
+ ],
+ "org/jetbrains/kotlin/idea/icons/expui/fieldValue": [
+  "org/jetbrains/kotlin/idea/icons/field_value"
+ ],
+ "org/jetbrains/kotlin/idea/icons/expui/fieldVariable": [
+  "org/jetbrains/kotlin/idea/icons/field_variable"
+ ],
+ "org/jetbrains/kotlin/idea/icons/expui/interfaceKotlin": [
+  "org/jetbrains/kotlin/idea/icons/interfaceKotlin"
+ ],
+ "org/jetbrains/kotlin/idea/icons/expui/kotlin": [
+  "org/jetbrains/kotlin/idea/icons/kotlin",
+  "org/jetbrains/kotlin/idea/icons/kotlin_file",
+  "org/jetbrains/kotlin/idea/icons/kotlin_launch_configuration"
+ ],
+ "org/jetbrains/kotlin/idea/icons/expui/kotlinGradleScript": [
+  "org/jetbrains/kotlin/idea/icons/kotlin_gradle_script"
+ ],
+ "org/jetbrains/kotlin/idea/icons/expui/kotlinScript": [
+  "org/jetbrains/kotlin/idea/icons/kotlin_script"
+ ],
+ "org/jetbrains/kotlin/idea/icons/expui/lambda": [
+  "org/jetbrains/kotlin/idea/icons/lambda"
+ ],
+ "org/jetbrains/kotlin/idea/icons/expui/objectKotlin": [
+  "org/jetbrains/kotlin/idea/icons/objectKotlin"
+ ],
+ "org/jetbrains/kotlin/idea/icons/expui/typeAlias": [
+  "org/jetbrains/kotlin/idea/icons/typeAlias"
+ ],
+ "org/jetbrains/kotlin/idea/icons/expui/value": [
+  "org/jetbrains/kotlin/idea/icons/value"
+ ],
+ "expui/fileTypes/scratches": [
+  "scope/scratches"
+ ]
+}
