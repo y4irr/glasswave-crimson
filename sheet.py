@@ -13,7 +13,7 @@ except OSError:
     font = ImageFont.load_default()
 for n, (name, (s, _)) in enumerate(I.items()):
     x, y = n % W * 100 + 14, n // W * 100 + 16
-    for size, dx in ((48, 8), (16, 64)):
+    for size, dx in ((48, 8), (16, 70)):
         png = subprocess.run(["rsvg-convert", "-w", str(size)], input=s.encode(), capture_output=True, check=True).stdout
         m = Image.open(io.BytesIO(png)).convert("RGBA")
         im.paste(m, (x + dx, y + 48 - size), m)

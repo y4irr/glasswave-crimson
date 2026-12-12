@@ -16,7 +16,8 @@ It takes its colours from the waves of the [Glasswave](https://github.com/y4irr/
 | Orange | errors, so they never look like a keyword |
 
 - **Readable red.** Every main code colour has a contrast of 7:1 or more on the editor background, and comments 5.8:1. The build stops if a main colour falls below its limit.
-- **Icons in the same colours.** Round for Java, rounded squares for Kotlin and files, sheets for things to read, two-tone folders by what they hold.
+- **Flat, minimal icons.** Kotlin classes carry the Kotlin logo and Java classes the cup: solid for a class, outlined for an
+  interface, and another colour for an enum or an object. Files show the sign of their format, and folders what they hold.
 - **Waves at night.** Close every file and the desktop's waves appear, in red.
 
 ![Every icon](docs/icons.png)

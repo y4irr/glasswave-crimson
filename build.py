@@ -6,7 +6,7 @@ import xml.etree.ElementTree as ET
 
 import icons
 
-VERSION = "1.1.0"
+VERSION = "1.2.0"
 HERE = os.path.dirname(os.path.realpath(__file__))
 P = dict(
     night="0d0b11", panel="121017", editor="17141d", raised="282230", line2="3d3547", line3="574d63",   # black with a hint of wine
